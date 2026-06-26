@@ -1,0 +1,13 @@
+
+> hermandad@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 1701ms
+ ○ Compiling / ...
+ ✓ Compiled / in 6.1s (516 modules)
+ GET / 200 in 6685ms
+ ✓ Compiled in 604ms (244 modules)
